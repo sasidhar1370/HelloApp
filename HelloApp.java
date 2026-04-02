@@ -4,11 +4,7 @@ public class HelloApp {
             System.out.println("Hello, World!");
             return;
         }
-        String greeting = "Hello, ";
-                for (String name : args) {
-            greeting += name + ", ";
-        }
-        greeting = greeting.substring(0, greeting.length() - 2);
-        System.out.println(greeting + "!");
+        String names = String.join(", ", args);
+        System.out.println("Hello, " + names + "!");
     }
 }
